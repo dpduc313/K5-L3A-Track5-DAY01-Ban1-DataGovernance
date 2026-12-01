@@ -1,0 +1,14 @@
+# Local reference copy of the assignment repository (not committed to team repo)
+_assignment/
+
+# Agent orchestration scratchpad & reports
+.ai/
+
+# Generated lab CSV outputs
+lab/out/
+
+# Python / pytest / Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
